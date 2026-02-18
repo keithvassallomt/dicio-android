@@ -234,4 +234,19 @@
     <string name="skill_listening_not_listening">Я не слушал</string>
     <string name="skill_listening_stop_listening">Хорошо</string>
     <string name="skill_sentence_example_listening">Перестать прослушивать</string>
+    <string name="skill_name_timer_machine">Timer Machine</string>
+    <string name="skill_sentence_example_timer_machine">Поставь таймер на пять минут</string>
+    <string name="skill_timer_machine_set">Таймер установлен на %1$s</string>
+    <string name="skill_timer_machine_set_name">Таймер %1$s установлен на %2$s</string>
+    <string name="skill_timer_machine_paused">Таймер %1$s приостановлен</string>
+    <string name="skill_timer_machine_resumed">Таймер %1$s возобновлён</string>
+    <string name="skill_timer_machine_cancelled">Таймер %1$s отменён</string>
+    <string name="skill_timer_machine_all_cancelled">Все таймеры отменены</string>
+    <string name="skill_timer_machine_list_none">Нет активных таймеров</string>
+    <string name="skill_timer_machine_list_one">Есть один активный таймер.</string>
+    <string name="skill_timer_machine_list_many">Есть %1$d активных таймеров.</string>
+    <string name="skill_timer_machine_list_item">%1$s, осталось %2$s</string>
+    <string name="skill_timer_machine_no_duration">На сколько поставить таймер\?</string>
+    <string name="skill_timer_machine_no_name">Пожалуйста, уточните какой таймер</string>
+    <string name="skill_timer_machine_not_installed">Приложение Timer Machine не установлено</string>
 </resources>

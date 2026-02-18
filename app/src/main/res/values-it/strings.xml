@@ -242,4 +242,19 @@
     <string name="failed_to_copy">Impossibile copiare negli appunti</string>
     <string name="skill_translation_auto">Auto</string>
     <string name="skill_search_duckduckgo_recaptcha">DuckDuckGo non ha fornito risultati: richiede la risoluzione di un Captcha</string>
+    <string name="skill_name_timer_machine">Timer Machine</string>
+    <string name="skill_sentence_example_timer_machine">Imposta un timer di cinque minuti</string>
+    <string name="skill_timer_machine_set">Timer impostato per %1$s</string>
+    <string name="skill_timer_machine_set_name">Timer %1$s impostato per %2$s</string>
+    <string name="skill_timer_machine_paused">Timer %1$s in pausa</string>
+    <string name="skill_timer_machine_resumed">Timer %1$s ripreso</string>
+    <string name="skill_timer_machine_cancelled">Timer %1$s annullato</string>
+    <string name="skill_timer_machine_all_cancelled">Tutti i timer sono stati annullati</string>
+    <string name="skill_timer_machine_list_none">Non ci sono timer attivi</string>
+    <string name="skill_timer_machine_list_one">C\'è un timer attivo.</string>
+    <string name="skill_timer_machine_list_many">Ci sono %1$d timer attivi.</string>
+    <string name="skill_timer_machine_list_item">%1$s, con %2$s rimanente</string>
+    <string name="skill_timer_machine_no_duration">Quanto deve durare il timer?</string>
+    <string name="skill_timer_machine_no_name">Specifica quale timer</string>
+    <string name="skill_timer_machine_not_installed">L\'app Timer Machine non è installata</string>
 </resources>

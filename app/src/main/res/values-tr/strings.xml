@@ -234,4 +234,19 @@
     <string name="skill_listening_disabled">Uyandırma sözcüğü hizmeti ayarlardan devre dışı bırakılmış</string>
     <string name="skill_name_listening">Uyandırma sözcüğü dinlemeyi düzenle</string>
     <string name="skill_sentence_example_listening">Dinlemeyi bırak</string>
+    <string name="skill_name_timer_machine">Timer Machine</string>
+    <string name="skill_sentence_example_timer_machine">Beş dakikalık bir zamanlayıcı kur</string>
+    <string name="skill_timer_machine_set">%1$s için zamanlayıcı kuruldu</string>
+    <string name="skill_timer_machine_set_name">%2$s için %1$s zamanlayıcısı kuruldu</string>
+    <string name="skill_timer_machine_paused">%1$s zamanlayıcısı duraklatıldı</string>
+    <string name="skill_timer_machine_resumed">%1$s zamanlayıcısı devam ettirildi</string>
+    <string name="skill_timer_machine_cancelled">%1$s zamanlayıcısı iptal edildi</string>
+    <string name="skill_timer_machine_all_cancelled">Tüm zamanlayıcılar iptal edildi</string>
+    <string name="skill_timer_machine_list_none">Etkin zamanlayıcı yok</string>
+    <string name="skill_timer_machine_list_one">Bir etkin zamanlayıcı var.</string>
+    <string name="skill_timer_machine_list_many">%1$d etkin zamanlayıcı var.</string>
+    <string name="skill_timer_machine_list_item">%1$s, kalan süre %2$s</string>
+    <string name="skill_timer_machine_no_duration">Zamanlayıcı ne kadar sürmeli\?</string>
+    <string name="skill_timer_machine_no_name">Lütfen hangi zamanlayıcıyı belirtin</string>
+    <string name="skill_timer_machine_not_installed">Timer Machine uygulaması yüklü değil</string>
 </resources>

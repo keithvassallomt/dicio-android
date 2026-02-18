@@ -222,4 +222,19 @@
     <string name="pref_weather_length_unit">Unidad de medida</string>
     <string name="pref_weather_length_unit_imperial">Imperial</string>
     <string name="skill_weather_celsius">°C</string>
+    <string name="skill_name_timer_machine">Timer Machine</string>
+    <string name="skill_sentence_example_timer_machine">Configura un temporizador de cinco minutos</string>
+    <string name="skill_timer_machine_set">Temporizador configurado para %1$s</string>
+    <string name="skill_timer_machine_set_name">Temporizador %1$s configurado para %2$s</string>
+    <string name="skill_timer_machine_paused">Temporizador %1$s pausado</string>
+    <string name="skill_timer_machine_resumed">Temporizador %1$s reanudado</string>
+    <string name="skill_timer_machine_cancelled">Temporizador %1$s cancelado</string>
+    <string name="skill_timer_machine_all_cancelled">Todos los temporizadores han sido cancelados</string>
+    <string name="skill_timer_machine_list_none">No hay temporizadores activos</string>
+    <string name="skill_timer_machine_list_one">Hay un temporizador activo.</string>
+    <string name="skill_timer_machine_list_many">Hay %1$d temporizadores activos.</string>
+    <string name="skill_timer_machine_list_item">%1$s, con %2$s restante</string>
+    <string name="skill_timer_machine_no_duration">¿Cuánto tiempo debe durar el temporizador?</string>
+    <string name="skill_timer_machine_no_name">Por favor, especifique qué temporizador</string>
+    <string name="skill_timer_machine_not_installed">La aplicación Timer Machine no está instalada</string>
 </resources>

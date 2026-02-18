@@ -241,4 +241,19 @@
     <string name="skill_sentence_example_translation">Traduis Hola d\'espagnol en anglais</string>
     <string name="failed_to_copy">Échec de la copie au presse-papier</string>
     <string name="skill_translation_auto">Auto</string>
+    <string name="skill_name_timer_machine">Timer Machine</string>
+    <string name="skill_sentence_example_timer_machine">Règle un minuteur de cinq minutes</string>
+    <string name="skill_timer_machine_set">Minuteur réglé pour %1$s</string>
+    <string name="skill_timer_machine_set_name">Minuteur %1$s réglé pour %2$s</string>
+    <string name="skill_timer_machine_paused">Minuteur %1$s mis en pause</string>
+    <string name="skill_timer_machine_resumed">Minuteur %1$s repris</string>
+    <string name="skill_timer_machine_cancelled">Minuteur %1$s annulé</string>
+    <string name="skill_timer_machine_all_cancelled">Tous les minuteurs ont été annulés</string>
+    <string name="skill_timer_machine_list_none">Il n\'y a aucun minuteur actif</string>
+    <string name="skill_timer_machine_list_one">Il y a un minuteur actif.</string>
+    <string name="skill_timer_machine_list_many">Il y a %1$d minuteurs actifs.</string>
+    <string name="skill_timer_machine_list_item">%1$s, avec %2$s restant</string>
+    <string name="skill_timer_machine_no_duration">Quelle doit être la durée du minuteur ?</string>
+    <string name="skill_timer_machine_no_name">Veuillez préciser quel minuteur</string>
+    <string name="skill_timer_machine_not_installed">L\'application Timer Machine n\'est pas installée</string>
 </resources>

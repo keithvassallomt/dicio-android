@@ -224,4 +224,19 @@
     <string name="skill_media_previous">Poprzednie…</string>
     <string name="skill_media_next">Następne…</string>
     <string name="skill_media_no_media_session">Żadna sesja mediów nie jest aktywna</string>
+    <string name="skill_name_timer_machine">Timer Machine</string>
+    <string name="skill_sentence_example_timer_machine">Ustaw minutnik na pięć minut</string>
+    <string name="skill_timer_machine_set">Minutnik ustawiony na %1$s</string>
+    <string name="skill_timer_machine_set_name">Minutnik %1$s ustawiony na %2$s</string>
+    <string name="skill_timer_machine_paused">Minutnik %1$s wstrzymany</string>
+    <string name="skill_timer_machine_resumed">Minutnik %1$s wznowiony</string>
+    <string name="skill_timer_machine_cancelled">Minutnik %1$s anulowany</string>
+    <string name="skill_timer_machine_all_cancelled">Wszystkie minutniki anulowane</string>
+    <string name="skill_timer_machine_list_none">Nie ma żadnych aktywnych minutników</string>
+    <string name="skill_timer_machine_list_one">Jest jeden aktywny minutnik.</string>
+    <string name="skill_timer_machine_list_many">Jest %1$d aktywnych minutników.</string>
+    <string name="skill_timer_machine_list_item">%1$s, pozostało %2$s</string>
+    <string name="skill_timer_machine_no_duration">Jak długo powinien trwać minutnik?</string>
+    <string name="skill_timer_machine_no_name">Proszę określić, który minutnik</string>
+    <string name="skill_timer_machine_not_installed">Aplikacja Timer Machine nie jest zainstalowana</string>
 </resources>

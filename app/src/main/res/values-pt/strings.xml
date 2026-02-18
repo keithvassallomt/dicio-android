@@ -203,4 +203,19 @@
     <string name="skill_media_no_media_session">Nenhuma sessão de mídia está ativa</string>
     <string name="wake_custom_service_foreground_notification">Ouvindo uma palavra de ativação personalizada</string>
     <string name="skill_listening_already_listening">Já estou ouvindo a palavra de despertar</string>
+    <string name="skill_name_timer_machine">Timer Machine</string>
+    <string name="skill_sentence_example_timer_machine">Define um alarme de cinco minutos</string>
+    <string name="skill_timer_machine_set">Alarme definido para %1$s</string>
+    <string name="skill_timer_machine_set_name">Alarme %1$s definido para %2$s</string>
+    <string name="skill_timer_machine_paused">Alarme %1$s pausado</string>
+    <string name="skill_timer_machine_resumed">Alarme %1$s retomado</string>
+    <string name="skill_timer_machine_cancelled">Alarme %1$s cancelado</string>
+    <string name="skill_timer_machine_all_cancelled">Todos os alarmes foram cancelados</string>
+    <string name="skill_timer_machine_list_none">Não há alarmes ativos</string>
+    <string name="skill_timer_machine_list_one">Há um alarme ativo.</string>
+    <string name="skill_timer_machine_list_many">Há %1$d alarmes ativos.</string>
+    <string name="skill_timer_machine_list_item">%1$s, com %2$s restante</string>
+    <string name="skill_timer_machine_no_duration">Quanto tempo deve durar o alarme?</string>
+    <string name="skill_timer_machine_no_name">Por favor especifique qual alarme</string>
+    <string name="skill_timer_machine_not_installed">A aplicação Timer Machine não está instalada</string>
 </resources>

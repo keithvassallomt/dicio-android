@@ -246,4 +246,19 @@
     <string name="skill_name_translation">Перекласти</string>
     <string name="skill_sentence_example_translation">Перекладіть Hola з іспанської на англійську</string>
     <string name="skill_translation_auto">Авто</string>
+    <string name="skill_name_timer_machine">Timer Machine</string>
+    <string name="skill_sentence_example_timer_machine">Встанови таймер на п\'ять хвилин</string>
+    <string name="skill_timer_machine_set">Таймер встановлено на %1$s</string>
+    <string name="skill_timer_machine_set_name">Таймер %1$s встановлено на %2$s</string>
+    <string name="skill_timer_machine_paused">Таймер %1$s призупинено</string>
+    <string name="skill_timer_machine_resumed">Таймер %1$s відновлено</string>
+    <string name="skill_timer_machine_cancelled">Таймер %1$s скасовано</string>
+    <string name="skill_timer_machine_all_cancelled">Усі таймери скасовано</string>
+    <string name="skill_timer_machine_list_none">Немає активних таймерів</string>
+    <string name="skill_timer_machine_list_one">Є один активний таймер.</string>
+    <string name="skill_timer_machine_list_many">Є %1$d активних таймерів.</string>
+    <string name="skill_timer_machine_list_item">%1$s, залишилось %2$s</string>
+    <string name="skill_timer_machine_no_duration">Як довго має тривати таймер?</string>
+    <string name="skill_timer_machine_no_name">Будь ласка, вкажіть який саме таймер</string>
+    <string name="skill_timer_machine_not_installed">Застосунок Timer Machine не встановлено</string>
 </resources>

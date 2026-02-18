@@ -234,4 +234,19 @@
     <string name="wake_service_start_notification_summary">Dicio kan de service niet starten op Android 11+ zonder handmatige interactie van de gebruiker.</string>
     <string name="wake_service_triggered_notification_summary">Dicio kan niet starten zonder notificatie te geven bij herkenning van het waakwoord op Android 10+.</string>
     <string name="wake_service_triggered_notification">Dicio waakwoord geactiveerd, tik om te openen</string>
+    <string name="skill_name_timer_machine">Timer Machine</string>
+    <string name="skill_sentence_example_timer_machine">Stel een timer in van vijf minuten</string>
+    <string name="skill_timer_machine_set">Timer ingesteld voor %1$s</string>
+    <string name="skill_timer_machine_set_name">Timer %1$s ingesteld voor %2$s</string>
+    <string name="skill_timer_machine_paused">Timer %1$s gepauzeerd</string>
+    <string name="skill_timer_machine_resumed">Timer %1$s hervat</string>
+    <string name="skill_timer_machine_cancelled">Timer %1$s geannuleerd</string>
+    <string name="skill_timer_machine_all_cancelled">Alle timers geannuleerd</string>
+    <string name="skill_timer_machine_list_none">Er zijn geen actieve timers</string>
+    <string name="skill_timer_machine_list_one">Er is één actieve timer.</string>
+    <string name="skill_timer_machine_list_many">Er zijn %1$d actieve timers.</string>
+    <string name="skill_timer_machine_list_item">%1$s, met %2$s resterend</string>
+    <string name="skill_timer_machine_no_duration">Hoe lang moet de timer lopen?</string>
+    <string name="skill_timer_machine_no_name">Geef aan welke timer je bedoelt</string>
+    <string name="skill_timer_machine_not_installed">De Timer Machine app is niet geïnstalleerd</string>
 </resources>

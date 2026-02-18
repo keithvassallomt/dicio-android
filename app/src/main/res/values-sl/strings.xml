@@ -137,4 +137,19 @@
 \nPaket:
 \nRazličica:
 \nVerzija operacijskega sistema:</string>
+    <string name="skill_name_timer_machine">Timer Machine</string>
+    <string name="skill_sentence_example_timer_machine">Nastavi časovnik na pet minut</string>
+    <string name="skill_timer_machine_set">Časovnik nastavljen na %1$s</string>
+    <string name="skill_timer_machine_set_name">Časovnik %1$s nastavljen na %2$s</string>
+    <string name="skill_timer_machine_paused">Časovnik %1$s zaustavljen</string>
+    <string name="skill_timer_machine_resumed">Časovnik %1$s nadaljevan</string>
+    <string name="skill_timer_machine_cancelled">Časovnik %1$s preklican</string>
+    <string name="skill_timer_machine_all_cancelled">Vsi časovniki preklicani</string>
+    <string name="skill_timer_machine_list_none">Ni aktivnih časovnikov</string>
+    <string name="skill_timer_machine_list_one">Aktiven je en časovnik.</string>
+    <string name="skill_timer_machine_list_many">Aktivnih je %1$d časovnikov.</string>
+    <string name="skill_timer_machine_list_item">%1$s, še %2$s preostane</string>
+    <string name="skill_timer_machine_no_duration">Koliko časa naj traja časovnik?</string>
+    <string name="skill_timer_machine_no_name">Prosim določi, kateri časovnik</string>
+    <string name="skill_timer_machine_not_installed">Aplikacija Timer Machine ni nameščena</string>
 </resources>

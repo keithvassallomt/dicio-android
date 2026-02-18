@@ -205,4 +205,19 @@
     <string name="pref_wake_custom_delete_summary">Retorna à palavra ativadora \"Hey Dicio\" padrão</string>
     <string name="pref_wake_custom_import">Importar palavra ativadora customizada</string>
     <string name="waiting">Aguardando…</string>
+    <string name="skill_name_timer_machine">Timer Machine</string>
+    <string name="skill_sentence_example_timer_machine">Defina um temporizador de cinco minutos</string>
+    <string name="skill_timer_machine_set">Temporizador definido para %1$s</string>
+    <string name="skill_timer_machine_set_name">Temporizador %1$s definido para %2$s</string>
+    <string name="skill_timer_machine_paused">Temporizador %1$s pausado</string>
+    <string name="skill_timer_machine_resumed">Temporizador %1$s retomado</string>
+    <string name="skill_timer_machine_cancelled">Temporizador %1$s cancelado</string>
+    <string name="skill_timer_machine_all_cancelled">Todos os temporizadores foram cancelados</string>
+    <string name="skill_timer_machine_list_none">Não há temporizadores ativos</string>
+    <string name="skill_timer_machine_list_one">Há um temporizador ativo.</string>
+    <string name="skill_timer_machine_list_many">Há %1$d temporizadores ativos.</string>
+    <string name="skill_timer_machine_list_item">%1$s, com %2$s restante</string>
+    <string name="skill_timer_machine_no_duration">Quanto tempo deve durar o temporizador?</string>
+    <string name="skill_timer_machine_no_name">Por favor, especifique qual temporizador</string>
+    <string name="skill_timer_machine_not_installed">O aplicativo Timer Machine não está instalado</string>
 </resources>

@@ -220,4 +220,19 @@
     <string name="skill_media_previous">முந்தைய ஊடகங்கள்…</string>
     <string name="skill_media_no_media_session">எந்த ஊடக அமர்வும் செயலில் இல்லை</string>
     <string name="skill_weather_fahrenheit">° f</string>
+    <string name="skill_name_timer_machine">Timer Machine</string>
+    <string name="skill_sentence_example_timer_machine">ஐந்து நிமிட டைமர் அமைக்கவும்</string>
+    <string name="skill_timer_machine_set">%1$s க்கு டைமர் அமைக்கப்பட்டது</string>
+    <string name="skill_timer_machine_set_name">டைமர் %1$s %2$s க்கு அமைக்கப்பட்டது</string>
+    <string name="skill_timer_machine_paused">டைமர் %1$s இடைநிறுத்தப்பட்டது</string>
+    <string name="skill_timer_machine_resumed">டைமர் %1$s மீண்டும் தொடங்கப்பட்டது</string>
+    <string name="skill_timer_machine_cancelled">டைமர் %1$s ரத்து செய்யப்பட்டது</string>
+    <string name="skill_timer_machine_all_cancelled">அனைத்து டைமர்களும் ரத்து செய்யப்பட்டன</string>
+    <string name="skill_timer_machine_list_none">செயலில் டைமர்கள் எதுவும் இல்லை</string>
+    <string name="skill_timer_machine_list_one">ஒரு செயலில் டைமர் உள்ளது.</string>
+    <string name="skill_timer_machine_list_many">%1$d செயலில் டைமர்கள் உள்ளன.</string>
+    <string name="skill_timer_machine_list_item">%1$s, %2$s மீதமுள்ளது</string>
+    <string name="skill_timer_machine_no_duration">டைமர் எவ்வளவு நேரம் இருக்க வேண்டும்?</string>
+    <string name="skill_timer_machine_no_name">எந்த டைமர் என்று குறிப்பிடவும்</string>
+    <string name="skill_timer_machine_not_installed">Timer Machine செயலி நிறுவப்படவில்லை</string>
 </resources>

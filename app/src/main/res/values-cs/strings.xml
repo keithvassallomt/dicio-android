@@ -246,4 +246,19 @@
     <string name="skill_name_translation">Překlad</string>
     <string name="skill_sentence_example_translation">Přelož Hola z jazyka španělština do jazyka angličtina</string>
     <string name="skill_translation_auto">Automaticky</string>
+    <string name="skill_name_timer_machine">Timer Machine</string>
+    <string name="skill_sentence_example_timer_machine">Nastav časovač na pět minut</string>
+    <string name="skill_timer_machine_set">Časovač nastaven na %1$s</string>
+    <string name="skill_timer_machine_set_name">Časovač %1$s nastaven na %2$s</string>
+    <string name="skill_timer_machine_paused">Časovač %1$s pozastaven</string>
+    <string name="skill_timer_machine_resumed">Časovač %1$s obnoven</string>
+    <string name="skill_timer_machine_cancelled">Časovač %1$s zrušen</string>
+    <string name="skill_timer_machine_all_cancelled">Všechny časovače zrušeny</string>
+    <string name="skill_timer_machine_list_none">Nejsou žádné aktivní časovače</string>
+    <string name="skill_timer_machine_list_one">Je jeden aktivní časovač.</string>
+    <string name="skill_timer_machine_list_many">Je %1$d aktivních časovačů.</string>
+    <string name="skill_timer_machine_list_item">%1$s, zbývá %2$s</string>
+    <string name="skill_timer_machine_no_duration">Jak dlouho by měl časovač trvat?</string>
+    <string name="skill_timer_machine_no_name">Určete prosím, který časovač</string>
+    <string name="skill_timer_machine_not_installed">Aplikace Timer Machine není nainstalována</string>
 </resources>

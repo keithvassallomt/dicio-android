@@ -141,4 +141,19 @@
     <string name="download">Unduhan</string>
     <string name="stt_not_available">Ucapan ke Teks tidak tersedia</string>
     <string name="stt_download">Unduh Ucapan ke Teks</string>
+    <string name="skill_name_timer_machine">Timer Machine</string>
+    <string name="skill_sentence_example_timer_machine">Pasang timer selama lima menit</string>
+    <string name="skill_timer_machine_set">Timer dipasang selama %1$s</string>
+    <string name="skill_timer_machine_set_name">Timer %1$s dipasang selama %2$s</string>
+    <string name="skill_timer_machine_paused">Timer %1$s dijeda</string>
+    <string name="skill_timer_machine_resumed">Timer %1$s dilanjutkan</string>
+    <string name="skill_timer_machine_cancelled">Timer %1$s dibatalkan</string>
+    <string name="skill_timer_machine_all_cancelled">Semua timer dibatalkan</string>
+    <string name="skill_timer_machine_list_none">Tidak ada timer yang aktif</string>
+    <string name="skill_timer_machine_list_one">Ada satu timer yang aktif.</string>
+    <string name="skill_timer_machine_list_many">Ada %1$d timer yang aktif.</string>
+    <string name="skill_timer_machine_list_item">%1$s, sisa %2$s</string>
+    <string name="skill_timer_machine_no_duration">Berapa lama timer harus berjalan?</string>
+    <string name="skill_timer_machine_no_name">Harap tentukan timer yang mana</string>
+    <string name="skill_timer_machine_not_installed">Aplikasi Timer Machine belum terpasang</string>
 </resources>

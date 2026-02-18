@@ -160,4 +160,19 @@
     <string name="downloaded">Descarregant</string>
     <string name="loaded">Carregant</string>
     <string name="all_skills_disabled_description">Siusplau activi algunes funcions dels ajustaments, d\'altra banda, Dicio no sera capaç de realizar ninguna acció</string>
+    <string name="skill_name_timer_machine">Timer Machine</string>
+    <string name="skill_sentence_example_timer_machine">Estableix un temporitzador de cinc minuts</string>
+    <string name="skill_timer_machine_set">Temporitzador establert per a %1$s</string>
+    <string name="skill_timer_machine_set_name">Temporitzador %1$s establert per a %2$s</string>
+    <string name="skill_timer_machine_paused">Temporitzador %1$s en pausa</string>
+    <string name="skill_timer_machine_resumed">Temporitzador %1$s reprès</string>
+    <string name="skill_timer_machine_cancelled">Temporitzador %1$s cancel·lat</string>
+    <string name="skill_timer_machine_all_cancelled">Tots els temporitzadors cancel·lats</string>
+    <string name="skill_timer_machine_list_none">No hi ha temporitzadors actius</string>
+    <string name="skill_timer_machine_list_one">Hi ha un temporitzador actiu.</string>
+    <string name="skill_timer_machine_list_many">Hi ha %1$d temporitzadors actius.</string>
+    <string name="skill_timer_machine_list_item">%1$s, amb %2$s restant</string>
+    <string name="skill_timer_machine_no_duration">Quant de temps ha de durar el temporitzador?</string>
+    <string name="skill_timer_machine_no_name">Si us plau, especifiqueu quin temporitzador</string>
+    <string name="skill_timer_machine_not_installed">L\'aplicació Timer Machine no està instal·lada</string>
 </resources>

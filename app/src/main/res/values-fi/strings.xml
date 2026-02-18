@@ -220,4 +220,19 @@
     <string name="pref_wake_custom_delete_summary">Palaa oletusarvoiseen \"Hei Dicio\" -herätyssanaan</string>
     <string name="pref_wake_custom_import">Tuo mukautettu herätyssana</string>
     <string name="wake_custom_service_foreground_notification">Kuunnellaan mukautettua herätyssanaa</string>
+    <string name="skill_name_timer_machine">Timer Machine</string>
+    <string name="skill_sentence_example_timer_machine">Aseta viiden minuutin ajastin</string>
+    <string name="skill_timer_machine_set">Ajastin asetettu %1$s</string>
+    <string name="skill_timer_machine_set_name">Ajastin %1$s asetettu %2$s</string>
+    <string name="skill_timer_machine_paused">Ajastin %1$s keskeytetty</string>
+    <string name="skill_timer_machine_resumed">Ajastin %1$s jatkettu</string>
+    <string name="skill_timer_machine_cancelled">Ajastin %1$s peruutettu</string>
+    <string name="skill_timer_machine_all_cancelled">Kaikki ajastimet peruutettu</string>
+    <string name="skill_timer_machine_list_none">Aktiivisia ajastimia ei ole</string>
+    <string name="skill_timer_machine_list_one">Yksi aktiivinen ajastin.</string>
+    <string name="skill_timer_machine_list_many">Aktiivisia ajastimia on %1$d.</string>
+    <string name="skill_timer_machine_list_item">%1$s, %2$s jäljellä</string>
+    <string name="skill_timer_machine_no_duration">Kuinka pitkä ajastimen tulisi olla?</string>
+    <string name="skill_timer_machine_no_name">Määritä mikä ajastin</string>
+    <string name="skill_timer_machine_not_installed">Timer Machine -sovellusta ei ole asennettu</string>
 </resources>

@@ -220,4 +220,19 @@
     <string name="skill_sentence_example_media">Nästa låt</string>
     <string name="skill_media_playing">Spelar media…</string>
     <string name="skill_media_pausing">Pausar media…</string>
+    <string name="skill_name_timer_machine">Timer Machine</string>
+    <string name="skill_sentence_example_timer_machine">Ställ in en timer på fem minuter</string>
+    <string name="skill_timer_machine_set">Timer inställd på %1$s</string>
+    <string name="skill_timer_machine_set_name">Timer %1$s inställd på %2$s</string>
+    <string name="skill_timer_machine_paused">Timer %1$s pausad</string>
+    <string name="skill_timer_machine_resumed">Timer %1$s återupptagen</string>
+    <string name="skill_timer_machine_cancelled">Timer %1$s avbruten</string>
+    <string name="skill_timer_machine_all_cancelled">Alla timrar avbrutna</string>
+    <string name="skill_timer_machine_list_none">Det finns inga aktiva timrar</string>
+    <string name="skill_timer_machine_list_one">Det finns en aktiv timer.</string>
+    <string name="skill_timer_machine_list_many">Det finns %1$d aktiva timrar.</string>
+    <string name="skill_timer_machine_list_item">%1$s, med %2$s kvar</string>
+    <string name="skill_timer_machine_no_duration">Hur lång ska timern vara?</string>
+    <string name="skill_timer_machine_no_name">Ange vilken timer</string>
+    <string name="skill_timer_machine_not_installed">Appen Timer Machine är inte installerad</string>
 </resources>

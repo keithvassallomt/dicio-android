@@ -127,4 +127,19 @@
     <string name="skill_name_current_time">Nuna tempo</string>
     <string name="skill_sentence_example_current_time">Kioma horo estas\?</string>
     <string name="skill_time_current_time">Nun estas %1$s</string>
+    <string name="skill_name_timer_machine">Timer Machine</string>
+    <string name="skill_sentence_example_timer_machine">Agordu tempumilon por kvin minutoj</string>
+    <string name="skill_timer_machine_set">Tempumilo agordita por %1$s</string>
+    <string name="skill_timer_machine_set_name">Tempumilo %1$s agordita por %2$s</string>
+    <string name="skill_timer_machine_paused">Tempumilo %1$s paŭzigita</string>
+    <string name="skill_timer_machine_resumed">Tempumilo %1$s rekomencita</string>
+    <string name="skill_timer_machine_cancelled">Tempumilo %1$s nuligita</string>
+    <string name="skill_timer_machine_all_cancelled">Ĉiuj tempumiloj nuligitaj</string>
+    <string name="skill_timer_machine_list_none">Ne estas aktivaj tempumiloj</string>
+    <string name="skill_timer_machine_list_one">Estas unu aktiva tempumilo.</string>
+    <string name="skill_timer_machine_list_many">Estas %1$d aktivaj tempumiloj.</string>
+    <string name="skill_timer_machine_list_item">%1$s, kun %2$s restanta</string>
+    <string name="skill_timer_machine_no_duration">Kiom longe devus daŭri la tempumilo?</string>
+    <string name="skill_timer_machine_no_name">Bonvolu specifi kiun tempumilon</string>
+    <string name="skill_timer_machine_not_installed">La aplikaĵo Timer Machine ne estas instalita</string>
 </resources>

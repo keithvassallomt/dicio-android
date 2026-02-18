@@ -246,4 +246,19 @@
     <string name="skill_sentence_example_translation">Übersetze Hola aus dem Spanischen ins Englische</string>
     <string name="failed_to_copy">Kopieren fehlgeschlagen</string>
     <string name="skill_translation_auto">Automatisch</string>
+    <string name="skill_name_timer_machine">Timer Machine</string>
+    <string name="skill_sentence_example_timer_machine">Stelle einen Timer für fünf Minuten ein</string>
+    <string name="skill_timer_machine_set">Timer für %1$s gestellt</string>
+    <string name="skill_timer_machine_set_name">Timer %1$s für %2$s gestellt</string>
+    <string name="skill_timer_machine_paused">Timer %1$s pausiert</string>
+    <string name="skill_timer_machine_resumed">Timer %1$s fortgesetzt</string>
+    <string name="skill_timer_machine_cancelled">Timer %1$s abgebrochen</string>
+    <string name="skill_timer_machine_all_cancelled">Alle Timer abgebrochen</string>
+    <string name="skill_timer_machine_list_none">Es gibt keine aktiven Timer</string>
+    <string name="skill_timer_machine_list_one">Es gibt einen aktiven Timer.</string>
+    <string name="skill_timer_machine_list_many">Es gibt %1$d aktive Timer.</string>
+    <string name="skill_timer_machine_list_item">%1$s, noch %2$s verbleibend</string>
+    <string name="skill_timer_machine_no_duration">Wie lange soll der Timer laufen?</string>
+    <string name="skill_timer_machine_no_name">Bitte gib an, welchen Timer du meinst</string>
+    <string name="skill_timer_machine_not_installed">Die Timer Machine App ist nicht installiert</string>
 </resources>

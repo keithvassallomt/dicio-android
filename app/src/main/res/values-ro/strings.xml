@@ -232,4 +232,19 @@
     <string name="skill_weather_kelvin">K</string>
     <string name="skill_weather_meters_per_second">m/s</string>
     <string name="skill_weather_miles_per_hour">mph</string>
+    <string name="skill_name_timer_machine">Timer Machine</string>
+    <string name="skill_sentence_example_timer_machine">Setează un cronometru pentru cinci minute</string>
+    <string name="skill_timer_machine_set">Cronometru setat pentru %1$s</string>
+    <string name="skill_timer_machine_set_name">Cronometrul %1$s setat pentru %2$s</string>
+    <string name="skill_timer_machine_paused">Cronometrul %1$s pus pe pauză</string>
+    <string name="skill_timer_machine_resumed">Cronometrul %1$s reluat</string>
+    <string name="skill_timer_machine_cancelled">Cronometrul %1$s anulat</string>
+    <string name="skill_timer_machine_all_cancelled">Toate cronometrele anulate</string>
+    <string name="skill_timer_machine_list_none">Nu există cronometre active</string>
+    <string name="skill_timer_machine_list_one">Există un cronometru activ.</string>
+    <string name="skill_timer_machine_list_many">Există %1$d cronometre active.</string>
+    <string name="skill_timer_machine_list_item">%1$s, cu %2$s rămas</string>
+    <string name="skill_timer_machine_no_duration">Cât timp ar trebui să dureze cronometrul?</string>
+    <string name="skill_timer_machine_no_name">Te rog specifică care cronometru</string>
+    <string name="skill_timer_machine_not_installed">Aplicația Timer Machine nu este instalată</string>
 </resources>

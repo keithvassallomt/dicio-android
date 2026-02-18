@@ -232,4 +232,19 @@
     <string name="skill_listening_disabled">خدمة كلمة الإيقاظ معوقة في الإعدادات</string>
     <string name="skill_name_listening">التحكم في الاستماع إلى كلمة الاستماع</string>
     <string name="skill_sentence_example_listening">توقف عن الاستماع</string>
+    <string name="skill_name_timer_machine">Timer Machine</string>
+    <string name="skill_sentence_example_timer_machine">اضبط مؤقتًا لمدة خمس دقائق</string>
+    <string name="skill_timer_machine_set">تم ضبط المؤقت على %1$s</string>
+    <string name="skill_timer_machine_set_name">تم ضبط المؤقت %1$s على %2$s</string>
+    <string name="skill_timer_machine_paused">تم إيقاف المؤقت %1$s مؤقتًا</string>
+    <string name="skill_timer_machine_resumed">تم استئناف المؤقت %1$s</string>
+    <string name="skill_timer_machine_cancelled">تم إلغاء المؤقت %1$s</string>
+    <string name="skill_timer_machine_all_cancelled">تم إلغاء جميع المؤقتات</string>
+    <string name="skill_timer_machine_list_none">لا توجد مؤقتات نشطة</string>
+    <string name="skill_timer_machine_list_one">يوجد مؤقت نشط واحد.</string>
+    <string name="skill_timer_machine_list_many">يوجد %1$d مؤقتات نشطة.</string>
+    <string name="skill_timer_machine_list_item">%1$s، متبقي %2$s</string>
+    <string name="skill_timer_machine_no_duration">كم من الوقت يجب أن يدوم المؤقت؟</string>
+    <string name="skill_timer_machine_no_name">يرجى تحديد أي مؤقت</string>
+    <string name="skill_timer_machine_not_installed">تطبيق Timer Machine غير مثبّت</string>
 </resources>

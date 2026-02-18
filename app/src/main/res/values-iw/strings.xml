@@ -246,4 +246,19 @@
     <string name="skill_translation_to">ל</string>
     <string name="skill_name_translation">תרגום</string>
     <string name="skill_sentence_example_translation">נא לתרגם את Hola מספרדית לאנגלית</string>
+    <string name="skill_name_timer_machine">Timer Machine</string>
+    <string name="skill_sentence_example_timer_machine">הגדר טיימר לחמש דקות</string>
+    <string name="skill_timer_machine_set">הטיימר הוגדר ל-%1$s</string>
+    <string name="skill_timer_machine_set_name">הטיימר %1$s הוגדר ל-%2$s</string>
+    <string name="skill_timer_machine_paused">הטיימר %1$s הושהה</string>
+    <string name="skill_timer_machine_resumed">הטיימר %1$s חודש</string>
+    <string name="skill_timer_machine_cancelled">הטיימר %1$s בוטל</string>
+    <string name="skill_timer_machine_all_cancelled">כל הטיימרים בוטלו</string>
+    <string name="skill_timer_machine_list_none">אין טיימרים פעילים</string>
+    <string name="skill_timer_machine_list_one">יש טיימר פעיל אחד.</string>
+    <string name="skill_timer_machine_list_many">יש %1$d טיימרים פעילים.</string>
+    <string name="skill_timer_machine_list_item">%1$s, נותרו %2$s</string>
+    <string name="skill_timer_machine_no_duration">כמה זמן צריך הטיימר להימשך?</string>
+    <string name="skill_timer_machine_no_name">נא לציין איזה טיימר</string>
+    <string name="skill_timer_machine_not_installed">היישומון Timer Machine אינו מותקן</string>
 </resources>
