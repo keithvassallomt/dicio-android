@@ -11,6 +11,9 @@
 /checkouts
 .kotlin
 
+# Dev notes
+/dev
+
 # Fastlane
 fastlane/report.xml
 fastlane/README.md

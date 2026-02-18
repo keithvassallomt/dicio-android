@@ -9,6 +9,7 @@ Dicio answers questions about:
 <li><b>calculator</b>: evaluates basic calculations - <i>What is four thousand and two times three minus a million divided by three hundred?</i></li>
 <li><b>telephone</b>: view and call contacts - <i>Call Tom</i></li>
 <li><b>timer</b>: set, query and cancel timers - <i>Set a timer for eleven minutes</i></li>
+<li><b>timer machine</b>: set, pause, cancel and list timers via <b>Timer Machine</b> - <i>Set a five minute pasta timer</i></li>
 <li><b>current time</b>: query current time - <i>What time is it?</i></li>
 <li><b>navigation</b>: opens the navigation app at the requested position - <i>Take me to New York, fifteenth avenue</i></li>
 <li><b>jokes</b>: tells you a joke - <i>Tell me a joke</i></li>

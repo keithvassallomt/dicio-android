@@ -1,0 +1,35 @@
+set:
+  - (set|start|create) a? .duration. timer
+  - (set|start|create) a? .duration. timer machine timer
+  - (set|start|create) a? timer (for|of)? .duration. (called|named .name.)?
+  - (set|start|create) a? timer machine timer (for|of)? .duration. (called|named .name.)?
+  - .duration. timer
+  - .duration. timer machine timer
+
+pause:
+  - pause (the|my)? .name. timer
+  - pause (the|my)? .name. timer machine timer
+  - pause (the|my)? timer (called|named)? .name.
+  - pause (the|my)? timer machine timer (called|named)? .name.
+
+resume:
+  - (resume|unpause|continue) (the|my)? .name. timer
+  - (resume|unpause|continue) (the|my)? .name. timer machine timer
+  - (resume|unpause|continue) (the|my)? timer (called|named)? .name.
+  - (resume|unpause|continue) (the|my)? timer machine timer (called|named)? .name.
+
+cancel:
+  - (cancel|stop|reset|dismiss|end) (the|my)? .name. timer
+  - (cancel|stop|reset|dismiss|end) (the|my)? .name. timer machine timer
+  - (cancel|stop|reset|dismiss|end) (the|my)? timer (called|named)? .name.
+  - (cancel|stop|reset|dismiss|end) (the|my)? timer machine timer (called|named)? .name.
+
+cancel_all:
+  - (cancel|stop|dismiss|reset|end) all (the|my)? time<r|rs>
+  - (cancel|stop|dismiss|reset|end) all (the|my)? timer machine time<r|rs>
+
+list:
+  - (list|show|display|check) (my|the)? time<r|rs>
+  - (list|show|display|check) (my|the)? timer machine time<r|rs>
+  - (what|which) time<r|rs> (are|is) (set|active|running|there)
+  - (what|which) timer machine time<r|rs> (are|is) (set|active|running|there)
